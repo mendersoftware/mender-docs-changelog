@@ -7,6 +7,14 @@ shortcode-core:
 github: false
 ---
 
+## 1.1.1 - 2026-11-26
+
+
+### Bug fixes
+
+- Fix occasional installation of a truncated docker-compose update module caused by a parallel-make race in the Makefile.
+
+
 ## 1.1.0 - 2026-10-13
 
 

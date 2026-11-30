@@ -7,6 +7,14 @@ shortcode-core:
 github: false
 ---
 
+## 1.6.1 - 2026-11-26
+
+
+### Dependency updates
+
+- *(deps)* Update debian docker tag to v13.7
+
+
 ## 1.6.0 - 2026-10-13
 
 
