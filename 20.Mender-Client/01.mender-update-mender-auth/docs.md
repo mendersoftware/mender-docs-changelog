@@ -7,6 +7,20 @@ shortcode-core:
 github: false
 ---
 
+## 5.2.1 - 2026-11-26
+
+
+### Bug fixes
+
+- Allow building without OpenSSL engine API support
+- *(progress_reader)* End the readout with a newline at 100%
+- Fix a successful deployment being reported as `failure` when the device was rebooted or lost power after the commit but before the final status report reached the server.
+
+### Dependency updates
+
+- *(deps)* Update src/common/vendor/lmdbxx digest to 2999bb2
+
+
 ## 5.2.0 - 2026-10-13
 
 

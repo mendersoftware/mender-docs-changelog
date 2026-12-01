@@ -7,6 +7,22 @@ shortcode-core:
 github: false
 ---
 
+## 3.1.1 - 2026-11-26
+
+
+### Bug fixes
+
+- Fix a deadlock that could leave mender-connect permanently disconnected after a JWT token change.
+- Fix mender-connect staying disconnected when authorization is lost and regained with the same token.
+- *(limits)* Path sanitization improvements ([MEN-10377](https://northerntech.atlassian.net/browse/MEN-10377))
+- *(limits)* Upload checks target path is symlink in FollowSymlink limit ([MEN-10377](https://northerntech.atlassian.net/browse/MEN-10377))
+
+### Dependency updates
+
+- *(deps)* Update module github.com/go-ozzo/ozzo-validation/v4 to v4.5.0
+  - github.com/go-ozzo/ozzo-validation/v4 v4.4.1 -> v4.5.0
+
+
 ## 3.1.0 - 2026-10-13
 
 
