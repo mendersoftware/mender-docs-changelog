@@ -7,6 +7,29 @@ shortcode-core:
 github: false
 ---
 
+## meta-mender wrynose-v2026.12
+
+### Changelogs
+
+New changes in meta-mender since wrynose-v2026.10.02:
+
+##### Bug Fixes
+
+* Guard fstab and udev rules with mender-image feature
+* Use sfdisk instead of sgdisk for GPT images
+* Guard mender-authd mender-updated service files with
+  mender-systemd feature
+* Guard mender-connect systemd service file with mender-systemd feature
+* Drop redundant dependencies in mender-part-images.bbclass
+* Fix hddimg live installer aborting because rootfs.img was missing
+
+##### Features
+
+* Add recipe for mender-gateway 2.0.1
+* Add recipes for Client 6.1.1
+* Fail the go recipes when the build's Go is older than go.mod requires
+  ([MEN-10339](https://northerntech.atlassian.net/browse/MEN-10339))
+
 
 ## meta-mender wrynose-v2026.10.02
 
@@ -187,6 +210,30 @@ New changes in meta-mender since scarthgap-v2026.04:
 * Remove recipes for `mender-artifact` 3.11, 4.0 and 4.1 series
 * Remove recipes for `mender` 4.0 series
 * Remove recipes for `mender-connect` 2.2 series
+
+
+## meta-mender scarthgap-v2026.12
+
+### Changelogs
+
+New changes in meta-mender since scarthgap-v2026.10.02:
+
+##### Bug Fixes
+
+* Use sfdisk instead of sgdisk for GPT images
+* Guard fstab and udev rules with mender-image feature
+* Guard mender-authd mender-updated service files with
+  mender-systemd feature
+* Guard mender-connect systemd service file with mender-systemd feature
+* Drop redundant dependencies in mender-part-images.bbclass
+* Fix hddimg live installer aborting because rootfs.img was missing
+
+##### Features
+
+* Add recipe for mender-gateway 2.0.1
+* Add recipes for Client 6.1.1
+* Fail the go recipes when the build's Go is older than go.mod requires
+  ([MEN-10339](https://northerntech.atlassian.net/browse/MEN-10339))
 
 
 ## meta-mender scarthgap-v2026.10.02
