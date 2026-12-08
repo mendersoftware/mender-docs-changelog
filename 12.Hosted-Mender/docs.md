@@ -7,7 +7,328 @@ shortcode-core:
 github: false
 ---
 
-## 5.0.0-saas.2 - 2026-11-25
+## 5.0.0-saas.4 - 2026-12-08
+
+
+### New features
+
+- *(deviceconfig)* Add input validation to device and tenant ID ([MEN-10310](https://northerntech.atlassian.net/browse/MEN-10310)) ([4ef554d](https://github.com/mendersoftware/mender-server-enterprise/commit/4ef554d66575ae3732c16292c4995fb0b4df8718)) by @bahaa-ghazal
+
+### Improvements
+
+- *(inventory)* Update saved filters through the app layer ([d0f1c3d](https://github.com/mendersoftware/mender-server-enterprise/commit/d0f1c3dcb9df4d19fc1172c9a576d6f7c2d4109d)) by @kjaskiewiczz
+
+### Bug fixes
+
+- *(gui)* Fixed an issue that caused uniform deployments to ignore a deployment device limit ([ME-789](https://northerntech.atlassian.net/browse/ME-789)) ([538cc23](https://github.com/mendersoftware/mender-server-enterprise/commit/538cc23c5a5fd9d971022752fb73d71c9eba87db)) by @mzedel
+- *(inventory)* Respond 400 on searches with an invalid $regex ([MEN-10446](https://northerntech.atlassian.net/browse/MEN-10446)) ([7e2d299](https://github.com/mendersoftware/mender-server-enterprise/commit/7e2d299402d935fb7c6a8b009e76bcd818c6be11)) by @kjaskiewiczz
+- *(inventory)* Respond 400 when executing a filter with an invalid $regex ([MEN-10446](https://northerntech.atlassian.net/browse/MEN-10446)) ([c330235](https://github.com/mendersoftware/mender-server-enterprise/commit/c330235708e8504dfa112f3a86096b6215a329c1)) by @kjaskiewiczz
+- *(inventory)* Validate $regex filter terms with MongoDB on save and update ([MEN-10446](https://northerntech.atlassian.net/browse/MEN-10446)) ([e6e1632](https://github.com/mendersoftware/mender-server-enterprise/commit/e6e16320a39c9a2ae0df9a3be538bbe34ac6a622)) by @kjaskiewiczz
+- *(gui)* Fixed an issue that could prevent getting redirected to the proper app as a logged in user ([59ba23f](https://github.com/mendersoftware/mender-server-enterprise/commit/59ba23fd55ba5383ce07b1f5d189c12f300c5698)) by @mzedel
+- *(inventory)* Fixed an issue that could slow down sorted search queries ([5aad1eb](https://github.com/mendersoftware/mender-server-enterprise/commit/5aad1eb20a9e16c8cbf0acb759e8bfbb34c49a52)) by @mzedel
+
+### Dependency updates
+
+- *(deps)* Update admin-panel-dependencies ([eb21517](https://github.com/mendersoftware/mender-server-enterprise/commit/eb21517afffe61216eb3f6a66f3e7c8b711d0cbd)) by @renovate-ring-mendersoftware[bot]
+
+  | datasource | package                          | from     | to       |
+  | ---------- | -------------------------------- | -------- | -------- |
+  | npm        | @mui/icons-material              | 9.5.0    | 9.6.0    |
+  | npm        | @mui/material                    | 9.5.0    | 9.6.0    |
+  | npm        | @mui/x-data-grid                 | 9.16.0   | 9.18.0   |
+  | npm        | @mui/x-date-pickers              | 9.16.0   | 9.18.0   |
+  | npm        | @northern.tech/eslint-config     | 0.7.1    | 0.7.4    |
+  | npm        | @northern.tech/store             | 0.50.0   | 0.51.2   |
+  | npm        | @northern.tech/themes            | 0.18.1   | 0.18.2   |
+  | npm        | @northern.tech/typescript-config | 0.3.2    | 0.3.3    |
+  | npm        | @northern.tech/utils             | 0.15.2   | 0.15.3   |
+  | npm        | @rspack/cli                      | 2.3.1    | 2.3.4    |
+  | npm        | @rspack/core                     | 2.3.1    | 2.3.4    |
+  | npm        | @rspack/dev-server               | 2.2.1    | 2.2.3    |
+  | npm        | @rspack/plugin-react-refresh     | 2.0.2    | 2.0.3    |
+  | npm        | @types/react                     | 19.3.0   | 19.3.3   |
+  | npm        | @types/validator                 | 13.15.10 | 13.15.11 |
+  | npm        | react-router                     | 8.5.0    | 8.5.3    |
+
+- *(deps)* Update dependency cryptography to v50 [security] ([a2dc8b9](https://github.com/mendersoftware/mender-server-enterprise/commit/a2dc8b9b925171a33504e5c063264581f6597f97)) by @renovate-ring-mendersoftware[bot]
+
+  | datasource | package      | from   | to     |
+  | ---------- | ------------ | ------ | ------ |
+  | pypi       | cryptography | 48.0.0 | 50.0.0 |
+
+- *(deps)* Update helm release mender to v8.6.0 ([1fda7a9](https://github.com/mendersoftware/mender-server-enterprise/commit/1fda7a96fe78d52744bb390c19a6ef3a30b5db74)) by @renovate-ring-mendersoftware[bot]
+
+  | datasource | package | from  | to    |
+  | ---------- | ------- | ----- | ----- |
+  | helm       | mender  | 8.5.4 | 8.6.0 |
+
+- *(deps)* Update docker base images ([047638a](https://github.com/mendersoftware/mender-server-enterprise/commit/047638a4f32c87fea6f960ac8952258205ad7471)) by @renovate-ring-mendersoftware[bot]
+
+  | datasource | package                  | from    | to      |
+  | ---------- | ------------------------ | ------- | ------- |
+  | docker     | docker.io/library/alpine | 3.24.4  | 3.25.0  |
+  | docker     | docker.io/library/node   | 26.13.1 | 26.14.0 |
+
+- *(deps)* Update docker-compose ([78b8e04](https://github.com/mendersoftware/mender-server-enterprise/commit/78b8e0419be61416a39abca3fd5d3af5c810262e)) by @renovate-ring-mendersoftware[bot]
+
+  | datasource | package                       | from   | to     |
+  | ---------- | ----------------------------- | ------ | ------ |
+  | docker     | docker.io/chrislusf/seaweedfs | 4.55   | 4.56   |
+  | docker     | mcr.microsoft.com/azure-cli   | 2.93.0 | 2.94.0 |
+
+- *(deps)* Update python-dependencies ([ff8e088](https://github.com/mendersoftware/mender-server-enterprise/commit/ff8e08814a481f45837e66613c34b9deb2bc8eaf)) by @renovate-ring-mendersoftware[bot]
+
+  | datasource | package      | from    | to      |
+  | ---------- | ------------ | ------- | ------- |
+  | pypi       | azure-cli    | 2.93.0  | 2.94.0  |
+  | pypi       | boto3        | 1.44.13 | 1.44.19 |
+  | pypi       | cryptography | 50.0.0  | 50.0.2  |
+  | pypi       | filelock     | 4.3.2   | 4.3.3   |
+  | pypi       | idna         | 3.20    | 3.21    |
+  | pypi       | pyotp        | 2.12.2  | 2.12.4  |
+  | pypi       | semver       | 3.2.0   | 3.2.1   |
+  | pypi       | tornado      | 6.6.1   | 6.6.2   |
+
+- *(deps)* Update github.com/mendersoftware/mender-artifact digest to 7a449d5 ([dc889c8](https://github.com/mendersoftware/mender-server-enterprise/commit/dc889c8c3c1228193f3b8306a7272649fd11d68b)) by @renovate-ring-mendersoftware[bot]
+
+  | datasource | package                                   | from                               | to                                 |
+  | ---------- | ----------------------------------------- | ---------------------------------- | ---------------------------------- |
+  | go         | github.com/mendersoftware/mender-artifact | v0.0.0-20261116102507-e56270c4a7cc | v0.0.0-20261202091842-7a449d50cae3 |
+
+- *(deps)* Update go modules ([98b9168](https://github.com/mendersoftware/mender-server-enterprise/commit/98b9168ed79020c5606b9a6a7b6806d2fed3551d)) by @renovate-ring-mendersoftware[bot]
+
+  | datasource | package                                              | from                               | to                                 |
+  | ---------- | ---------------------------------------------------- | ---------------------------------- | ---------------------------------- |
+  | go         | github.com/Azure/azure-sdk-for-go/sdk/storage/azblob | v1.8.3                             | v1.8.4                             |
+  | go         | github.com/aws/aws-sdk-go-v2                         | v1.48.2                            | v1.49.0                            |
+  | go         | github.com/aws/aws-sdk-go-v2/config                  | v1.33.23                           | v1.33.26                           |
+  | go         | github.com/aws/aws-sdk-go-v2/credentials             | v1.21.5                            | v1.21.7                            |
+  | go         | github.com/aws/aws-sdk-go-v2/service/iot             | v1.84.14                           | v1.84.15                           |
+  | go         | github.com/aws/aws-sdk-go-v2/service/iotdataplane    | v1.42.8                            | v1.42.9                            |
+  | go         | github.com/aws/aws-sdk-go-v2/service/s3              | v1.116.2                           | v1.117.1                           |
+  | go         | github.com/aws/smithy-go                             | v1.28.11                           | v1.28.13                           |
+  | go         | github.com/golang-jwt/jwt/v5                         | v5.3.1                             | v5.4.0                             |
+  | go         | github.com/mendersoftware/mender-artifact            | v0.0.0-20261116102507-e56270c4a7cc | v0.0.0-20261202091842-7a449d50cae3 |
+  | go         | golang.org/x/crypto                                  | v0.59.0                            | v0.60.0                            |
+
+- *(deps)* Update dependency googleapis to v191 ([5967dd7](https://github.com/mendersoftware/mender-server-enterprise/commit/5967dd769dc0543b7d8465a890d995b2ee1f38d3)) by @renovate-ring-mendersoftware[bot]
+
+  | datasource | package    | from    | to      |
+  | ---------- | ---------- | ------- | ------- |
+  | npm        | googleapis | 190.0.0 | 191.0.0 |
+
+- *(deps)* Update npm-dev-dependencies ([5edfc1e](https://github.com/mendersoftware/mender-server-enterprise/commit/5edfc1e45be1670338a159e5913362c3f12acd08)) by @renovate-ring-mendersoftware[bot]
+
+  | datasource | package                      | from    | to      |
+  | ---------- | ---------------------------- | ------- | ------- |
+  | npm        | @mswjs/interceptors          | 0.45.14 | 0.45.15 |
+  | npm        | @rspack/cli                  | 2.3.4   | 2.3.6   |
+  | npm        | @rspack/core                 | 2.3.4   | 2.3.6   |
+  | npm        | @rspack/plugin-react-refresh | 2.0.3   | 2.0.4   |
+  | npm        | @sentry/webpack-plugin       | 11.20.0 | 11.23.0 |
+  | npm        | @testing-library/user-event  | 14.6.13 | 14.6.14 |
+  | npm        | @vitejs/plugin-react         | 6.3.0   | 6.3.1   |
+  | npm        | globals                      | 17.14.0 | 17.15.0 |
+  | npm        | lint-staged                  | 17.6.3  | 17.7.0  |
+  | npm        | msw                          | 3.0.8   | 3.0.9   |
+  | npm        | prettier                     | 3.10.1  | 3.10.2  |
+
+- *(deps)* Update dependency inquirer to v14.3.2 ([be66f3a](https://github.com/mendersoftware/mender-server-enterprise/commit/be66f3a1f24ca759c2a43295fc16edda8ce5aaee)) by @renovate-ring-mendersoftware[bot]
+
+  | datasource | package  | from   | to     |
+  | ---------- | -------- | ------ | ------ |
+  | npm        | inquirer | 14.3.1 | 14.3.2 |
+
+- *(deps)* Update dependency @playwright/test to v1.65.2 ([446b06a](https://github.com/mendersoftware/mender-server-enterprise/commit/446b06a67d9f850814cab93656d6925778da4ccd)) by @renovate-ring-mendersoftware[bot]
+
+  | datasource | package          | from   | to     |
+  | ---------- | ---------------- | ------ | ------ |
+  | npm        | @playwright/test | 1.65.1 | 1.65.2 |
+
+- *(deps)* Update node.js to v26.14.0 ([fc1aba6](https://github.com/mendersoftware/mender-server-enterprise/commit/fc1aba63b05443abb8a8a74fdac027d6ff00724c)) by @renovate-ring-mendersoftware[bot]
+
+  | datasource | package                | from    | to      |
+  | ---------- | ---------------------- | ------- | ------- |
+  | docker     | docker.io/library/node | 26.13.1 | 26.14.0 |
+
+- *(deps)* Update npm-mui to v9.19.0 ([9d8cfe4](https://github.com/mendersoftware/mender-server-enterprise/commit/9d8cfe450fe2ee08c8c812a97a953b156970ccab)) by @renovate-ring-mendersoftware[bot]
+
+  | datasource | package             | from   | to     |
+  | ---------- | ------------------- | ------ | ------ |
+  | npm        | @mui/x-charts       | 9.18.1 | 9.19.0 |
+  | npm        | @mui/x-date-pickers | 9.18.0 | 9.19.0 |
+
+
+### All tickets resolved in this release
+
+| Ticket |
+|---|
+| [ME-789](https://northerntech.atlassian.net/browse/ME-789) |
+| [MEN-10446](https://northerntech.atlassian.net/browse/MEN-10446) |
+| [MEN-10310](https://northerntech.atlassian.net/browse/MEN-10310) |
+
+
+## 5.0.0-saas.3 - 2026-12-02
+
+
+### New features
+
+- *(gui)* Added support for integration auditlog events ([MEN-10429](https://northerntech.atlassian.net/browse/MEN-10429)) ([86ced69](https://github.com/mendersoftware/mender-server-enterprise/commit/86ced692303bdcbd2b72acc50733a5cbd7f68bde)) by @mzedel
+- *(tenantadm)* Apply common validation on management endpoints ([MEN-10130](https://northerntech.atlassian.net/browse/MEN-10130)) ([c1be17d](https://github.com/mendersoftware/mender-server-enterprise/commit/c1be17dcd2415c62cb9bb8530e87af735c05e31b)) by @bahaa-ghazal
+
+### Improvements
+
+- *(iot-manager)* Normalize path parameters to OpenAPI Spec ([63b15a3](https://github.com/mendersoftware/mender-server-enterprise/commit/63b15a3b1ad036c6495ce6068e1982680a18db1a)) by @alfrunes
+- *(workflows)* Move input parameter initialization to initializer ([8fccc3c](https://github.com/mendersoftware/mender-server-enterprise/commit/8fccc3c86525f97dc8f2f7803ead96e7d7beee05)) by @alfrunes
+- *(inventory)* Compact filter validation expression ([011996d](https://github.com/mendersoftware/mender-server-enterprise/commit/011996d05351809abfb6dd516061409e43e2e253)) by @alfrunes
+
+### Bug fixes
+
+- *(gui)* Ensured artifact upload issues show up correctly when the uploaded item changes ([QA-1869](https://northerntech.atlassian.net/browse/QA-1869)) ([393509e](https://github.com/mendersoftware/mender-server-enterprise/commit/393509e5071a5682d4468e6f6d197d474fef839b)) by @mzedel
+- Allow skipping the e-mail domain DNS check on air-gapped setups ([QA-1861](https://northerntech.atlassian.net/browse/QA-1861)) ([e988622](https://github.com/mendersoftware/mender-server-enterprise/commit/e988622af7f7e1a913c9dec700767a7ed994f3c6)) by @kjaskiewiczz
+- Skip the e-mail domain DNS check in tenantadm on air-gapped setups ([QA-1861](https://northerntech.atlassian.net/browse/QA-1861)) ([94f1627](https://github.com/mendersoftware/mender-server-enterprise/commit/94f1627093489b664cae63f523df6e7082811bca)) by @kjaskiewiczz
+- *(useradm)* Revoking pat returns 404 if token does not exist ([MEN-10448](https://northerntech.atlassian.net/browse/MEN-10448)) ([c08b238](https://github.com/mendersoftware/mender-server-enterprise/commit/c08b2383a22e6b8ae3c9c3620a8531afba71b179)) by @alfrunes
+- *(iot-manager)* HTTP status setting device state for missing device ([MEN-10443](https://northerntech.atlassian.net/browse/MEN-10443)) ([3e19160](https://github.com/mendersoftware/mender-server-enterprise/commit/3e19160ffb417c7683febdd0efadb89611e7500e)) by @alfrunes
+- *(gui)* Only check for dynamic groups on setups that support it ([MEN-10441](https://northerntech.atlassian.net/browse/MEN-10441)) ([0832890](https://github.com/mendersoftware/mender-server-enterprise/commit/0832890071119e290706ef239a896d2c14d17b0f)) by @mzedel
+- *(gui)* Use per-tier limits for authset accept disabling ([MEN-10452](https://northerntech.atlassian.net/browse/MEN-10452)) ([a87324f](https://github.com/mendersoftware/mender-server-enterprise/commit/a87324f438571edf5deeec05f7788645c139211e)) by @mineralsfree
+- *(gui)* Supply tier when preauthorizing device ([QA-1878](https://northerntech.atlassian.net/browse/QA-1878)) ([283a2c5](https://github.com/mendersoftware/mender-server-enterprise/commit/283a2c58db8e8c49590e541bfd2d83c1b4de46b5)) by @mineralsfree
+- *(gui)* Use per-tier warning in device list ([QA-1878](https://northerntech.atlassian.net/browse/QA-1878)) ([cc7d45e](https://github.com/mendersoftware/mender-server-enterprise/commit/cc7d45e5ce53371035e71850cf97f06c7e13fa1c)) by @mineralsfree
+- *(gui)* Fixed test device filter link getting reset ([MEN-10471](https://northerntech.atlassian.net/browse/MEN-10471)) ([325bc3d](https://github.com/mendersoftware/mender-server-enterprise/commit/325bc3d427e737d71204844cd62f96df68d36fb3)) by @mineralsfree
+- *(gui)* Avoid device filters overriding the selected device when navigating ([MEN-10471](https://northerntech.atlassian.net/browse/MEN-10471)) ([0782536](https://github.com/mendersoftware/mender-server-enterprise/commit/07825364bd06482a7c56dac8f1a6b15b2d173410)) by @mineralsfree
+- *(useradm)* Limits and validations ([MEN-10131](https://northerntech.atlassian.net/browse/MEN-10131)) ([4804f1a](https://github.com/mendersoftware/mender-server-enterprise/commit/4804f1af70601e626145168a07efea22ce72a2f7)) by @merlin-northern
+- *(gui)* Limited device limit billing hints to hosted setups ([QA-1870](https://northerntech.atlassian.net/browse/QA-1870)) ([ca5e1c9](https://github.com/mendersoftware/mender-server-enterprise/commit/ca5e1c968d9856ddcd2d194e32eecb0262af55d6)) by @mzedel
+- *(admin-panel)* Try to avoid tenant change requests to add auditlog entries to actual changes only ([89c89d2](https://github.com/mendersoftware/mender-server-enterprise/commit/89c89d231141fee315f18cf1f2fc015e329cf24a)) by @mzedel
+- *(admin-panel)* Allow partial form refresh when saving changes ([bc903a2](https://github.com/mendersoftware/mender-server-enterprise/commit/bc903a222bceb36509872670d3a2d1c139c932ca)) by @mzedel
+- *(iot-manager)* Apply parameter constraints from OpenAPI spec ([MEN-10134](https://northerntech.atlassian.net/browse/MEN-10134)) ([ce6852a](https://github.com/mendersoftware/mender-server-enterprise/commit/ce6852a53292abb06209add42a7c687b4664e165)) by @alfrunes
+- *(deployments)* Add TenantID validation rules to provision Tenant API ([MEN-10306](https://northerntech.atlassian.net/browse/MEN-10306)) ([784c0d1](https://github.com/mendersoftware/mender-server-enterprise/commit/784c0d1a69ad5645384db0618dc7b63070856996)) by @alfrunes
+- *(inventory)* Add tenant ID validation on provision tenant API ([MEN-10306](https://northerntech.atlassian.net/browse/MEN-10306)) ([a0a27f3](https://github.com/mendersoftware/mender-server-enterprise/commit/a0a27f3d317a1ff56be41d6adf93815f0489913a)) by @alfrunes
+- *(useradm)* Add stricter TenantID sanitization to internal APIs ([MEN-10306](https://northerntech.atlassian.net/browse/MEN-10306)) ([c55b3d4](https://github.com/mendersoftware/mender-server-enterprise/commit/c55b3d4d235fece1a1ec023b9cc108b42eb72b30)) by @alfrunes
+- *(workflows)* Enforce constraints on shared definitions ([MEN-10306](https://northerntech.atlassian.net/browse/MEN-10306)) ([67a4a9e](https://github.com/mendersoftware/mender-server-enterprise/commit/67a4a9e5990eb86c083ebe657778c3dc38cb61e3)) by @alfrunes
+- *(inventory)* Ensure consistent validation rules for filter parameters ([05b84d9](https://github.com/mendersoftware/mender-server-enterprise/commit/05b84d93f37a223791397add62b71b2cdc447853)) by @alfrunes
+
+### Dependency updates
+
+- *(deps)* Update go modules (development) ([f3d0279](https://github.com/mendersoftware/mender-server-enterprise/commit/f3d0279dcb8ddde2c72e403a054e807a2dfb0ad6)) by @renovate-ring-mendersoftware[bot]
+
+  | datasource | package                               | from                 | to                    |
+  | ---------- | ------------------------------------- | -------------------- | --------------------- |
+  | go         | github.com/compose-spec/compose-go/v2 | v2.16.2              | v2.17.0               |
+  | go         | github.com/docker/cli                 | v29.9.3+incompatible | v29.10.1+incompatible |
+  | go         | github.com/docker/compose/v5          | v5.7.1               | v5.8.1                |
+
+- *(deps)* Update npm-dev-dependencies ([1dbbd01](https://github.com/mendersoftware/mender-server-enterprise/commit/1dbbd0171f4e062c75d8e0891e7d599283d5796c)) by @renovate-ring-mendersoftware[bot]
+
+  | datasource | package                     | from    | to      |
+  | ---------- | --------------------------- | ------- | ------- |
+  | npm        | @rspack/cli                 | 2.3.2   | 2.3.3   |
+  | npm        | @rspack/core                | 2.3.2   | 2.3.3   |
+  | npm        | @sentry/webpack-plugin      | 11.12.0 | 11.16.0 |
+  | npm        | @testing-library/user-event | 14.6.10 | 14.6.13 |
+  | npm        | @vitest/coverage-v8         | 5.1.0   | 5.1.1   |
+  | npm        | lint-staged                 | 17.6.1  | 17.6.2  |
+  | npm        | msw                         | 3.0.6   | 3.0.7   |
+  | npm        | vitest                      | 5.1.0   | 5.1.1   |
+
+- *(deps)* Update python-dependencies ([3363552](https://github.com/mendersoftware/mender-server-enterprise/commit/336355215a1f0c8a831005928c2f28cc637b6fc2)) by @renovate-ring-mendersoftware[bot]
+
+  | datasource | package   | from   | to      |
+  | ---------- | --------- | ------ | ------- |
+  | pypi       | boto3     | 1.44.9 | 1.44.13 |
+  | pypi       | filelock  | 4.3.0  | 4.3.2   |
+  | pypi       | packaging | 26.3   | 26.4    |
+  | pypi       | pymongo   | 4.20.1 | 4.20.2  |
+  | pypi       | pyotp     | 2.12.1 | 2.12.2  |
+  | pypi       | redis     | 8.1.0  | 8.2.0   |
+  | pypi       | semver    | 3.1.2  | 3.2.0   |
+
+- *(deps)* Update go modules ([5c1ff03](https://github.com/mendersoftware/mender-server-enterprise/commit/5c1ff03889c496425bb427435e8dce778df1295c)) by @renovate-ring-mendersoftware[bot]
+
+  | datasource | package                                           | from     | to       |
+  | ---------- | ------------------------------------------------- | -------- | -------- |
+  | go         | github.com/alicebob/miniredis/v2                  | v2.40.0  | v2.41.0  |
+  | go         | github.com/aws/aws-sdk-go-v2                      | v1.48.0  | v1.48.2  |
+  | go         | github.com/aws/aws-sdk-go-v2/config               | v1.33.21 | v1.33.23 |
+  | go         | github.com/aws/aws-sdk-go-v2/credentials          | v1.21.3  | v1.21.5  |
+  | go         | github.com/aws/aws-sdk-go-v2/service/iot          | v1.84.12 | v1.84.14 |
+  | go         | github.com/aws/aws-sdk-go-v2/service/iotdataplane | v1.42.6  | v1.42.8  |
+  | go         | github.com/aws/aws-sdk-go-v2/service/s3           | v1.116.0 | v1.116.2 |
+  | go         | github.com/aws/smithy-go                          | v1.28.9  | v1.28.11 |
+  | go         | github.com/redis/go-redis/v9                      | v9.23.0  | v9.24.1  |
+  | go         | github.com/vektra/mockery/v3                      | v3.9.1   | v3.9.2   |
+
+- *(deps)* Update docker-compose ([02ea963](https://github.com/mendersoftware/mender-server-enterprise/commit/02ea9638a976630b3dbf2c361cbd1cc346dee690)) by @renovate-ring-mendersoftware[bot]
+
+  | datasource | package                       | from    | to     |
+  | ---------- | ----------------------------- | ------- | ------ |
+  | docker     | docker.io/chrislusf/seaweedfs | 4.54    | 4.55   |
+  | docker     | docker.io/library/redis       | 8.10    | 8.12   |
+  | docker     | docker.io/library/traefik     | v3.7.19 | v3.8.0 |
+  | docker     | docker.io/rustfs/rustfs       | 1.0.6   | 1.0.7  |
+
+- *(deps)* Update redis docker tag to v8.12 ([553257b](https://github.com/mendersoftware/mender-server-enterprise/commit/553257bd21ce194a5edaa36a6c5f7ee0b8bc393a)) by @renovate-ring-mendersoftware[bot]
+
+  | datasource | package | from | to   |
+  | ---------- | ------- | ---- | ---- |
+  | docker     | redis   | 8.10 | 8.12 |
+
+- *(deps)* Replace module github.com/golang-jwt/jwt/v4 with v5 ([88a00b2](https://github.com/mendersoftware/mender-server-enterprise/commit/88a00b2b730d8d9743ed691d92e682baaceb6363)) by @renovate-ring-mendersoftware[bot]
+- *(deps)* Update npm-mui ([d5c03eb](https://github.com/mendersoftware/mender-server-enterprise/commit/d5c03eb3be094cb7c9895a0fbfa64a9a463b898b)) by @renovate-ring-mendersoftware[bot]
+
+  | datasource | package             | from   | to     |
+  | ---------- | ------------------- | ------ | ------ |
+  | npm        | @mui/icons-material | 9.5.0  | 9.6.0  |
+  | npm        | @mui/material       | 9.5.0  | 9.6.0  |
+  | npm        | @mui/x-charts       | 9.18.0 | 9.18.1 |
+
+- *(deps)* Update dependency @playwright/test to v1.65.1 ([452eb7c](https://github.com/mendersoftware/mender-server-enterprise/commit/452eb7cb66b32c9a3a7c4cdd136ff29cf3a094b0)) by @renovate-ring-mendersoftware[bot]
+
+  | datasource | package          | from   | to     |
+  | ---------- | ---------------- | ------ | ------ |
+  | npm        | @playwright/test | 1.65.0 | 1.65.1 |
+
+- *(deps)* Update npm-prod-dependencies ([5cca224](https://github.com/mendersoftware/mender-server-enterprise/commit/5cca22467e8a2f7f36b22d3ccda5c5cb67e2bda8)) by @renovate-ring-mendersoftware[bot]
+
+  | datasource | package              | from    | to      |
+  | ---------- | -------------------- | ------- | ------- |
+  | npm        | @northern.tech/store | 0.51.0  | 0.51.1  |
+  | npm        | @reduxjs/toolkit     | 2.14.0  | 2.15.0  |
+  | npm        | @sentry/react        | 11.12.0 | 11.20.0 |
+  | npm        | @stripe/stripe-js    | 10.3.0  | 10.4.0  |
+  | npm        | react-dropzone       | 20.2.0  | 20.2.1  |
+  | npm        | react-router         | 8.5.1   | 8.5.3   |
+
+- *(deps)* Update module go.opentelemetry.io/otel/sdk to v1.47.0 [security] ([ee8c249](https://github.com/mendersoftware/mender-server-enterprise/commit/ee8c2490155b901eca78a63466323db794fb81eb)) by @renovate-ring-mendersoftware[bot]
+
+  | datasource | package                      | from    | to      |
+  | ---------- | ---------------------------- | ------- | ------- |
+  | go         | go.opentelemetry.io/otel/sdk | v1.46.0 | v1.47.0 |
+
+- *(deps-dev)* Bump glob from 14.0.4 to 14.0.7 in /frontend ([1c794f3](https://github.com/mendersoftware/mender-server-enterprise/commit/1c794f3f11ae901d69f725481e97199d313e2f47)) by @dependabot[bot]
+- *(deps-dev)* Bump terser from 5.46.2 to 5.51.4 in /frontend ([116d9ea](https://github.com/mendersoftware/mender-server-enterprise/commit/116d9ea564e7ff832566f0868a5a34742683677e)) by @dependabot[bot]
+- *(deps-dev)* Bump cross-spawn from 7.0.6 to 7.1.2 in /frontend ([3a2d4b5](https://github.com/mendersoftware/mender-server-enterprise/commit/3a2d4b585bcf8e0793bac6ceb80038c15d4356b1)) by @dependabot[bot]
+- *(deps)* Bump minimatch, @typescript-eslint/eslint-plugin, ... ([d2c51f2](https://github.com/mendersoftware/mender-server-enterprise/commit/d2c51f203456ad292000df9ace74b031d6a95845)) by @dependabot[bot]
+
+### All tickets resolved in this release
+
+| Ticket |
+|---|
+| [MEN-10429](https://northerntech.atlassian.net/browse/MEN-10429) |
+| [QA-1869](https://northerntech.atlassian.net/browse/QA-1869) |
+| [QA-1861](https://northerntech.atlassian.net/browse/QA-1861) |
+| [MEN-10448](https://northerntech.atlassian.net/browse/MEN-10448) |
+| [MEN-10443](https://northerntech.atlassian.net/browse/MEN-10443) |
+| [MEN-10441](https://northerntech.atlassian.net/browse/MEN-10441) |
+| [MEN-10452](https://northerntech.atlassian.net/browse/MEN-10452) |
+| [QA-1878](https://northerntech.atlassian.net/browse/QA-1878) |
+| [MEN-10471](https://northerntech.atlassian.net/browse/MEN-10471) |
+| [MEN-10131](https://northerntech.atlassian.net/browse/MEN-10131) |
+| [MEN-10130](https://northerntech.atlassian.net/browse/MEN-10130) |
+| [QA-1870](https://northerntech.atlassian.net/browse/QA-1870) |
+| [MEN-10134](https://northerntech.atlassian.net/browse/MEN-10134) |
+| [MEN-10306](https://northerntech.atlassian.net/browse/MEN-10306) |
+
+
+## 5.0.0-saas.2 - 2026-11-24
 
 
 ### New features
