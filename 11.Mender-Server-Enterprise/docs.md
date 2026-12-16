@@ -85,6 +85,11 @@ github: false
 
 ## 4.1.3 - 2026-07-28
 
+### Security fixes
+
+- Fixed CVE-2026-107905 - Cross-tenant takeover through admin user management.
+  See the official announcement for more information:
+  [mender.io/blog/cve-2026-107905-cve-2026-56133-cve-2026-107906-cve-2026-111863-security-vulnerabilities-in-mender-server](https://mender.io/blog/cve-2026-107905-cve-2026-56133-cve-2026-107906-cve-2026-111863-security-vulnerabilities-in-mender-server)
 
 ### Bug fixes
 
@@ -112,6 +117,11 @@ github: false
 
 ## 4.0.4 - 2026-07-28
 
+### Security fixes
+
+- Fixed CVE-2026-107905 - Cross-tenant takeover through admin user management.
+  See the official announcement for more information:
+  [mender.io/blog/cve-2026-107905-cve-2026-56133-cve-2026-107906-cve-2026-111863-security-vulnerabilities-in-mender-server](https://mender.io/blog/cve-2026-107905-cve-2026-56133-cve-2026-107906-cve-2026-111863-security-vulnerabilities-in-mender-server)
 
 ### Dependency updates
 
