@@ -122,6 +122,11 @@ github: false
 
 ## 4.1.2 - 2026-07-09
 
+### Security fixes
+
+- Fixed CVE-2026-56133 - Unauthorized tenant removal.
+  See the official announcement for more information:
+  [mender.io/blog/cve-2026-107905-cve-2026-56133-cve-2026-107906-cve-2026-111863-security-vulnerabilities-in-mender-server](https://mender.io/blog/cve-2026-107905-cve-2026-56133-cve-2026-107906-cve-2026-111863-security-vulnerabilities-in-mender-server)
 
 ### Bug fixes
 
@@ -140,6 +145,11 @@ github: false
 
 ## 4.0.3 - 2026-07-10
 
+### Security fixes
+
+- Fixed CVE-2026-56133 - Unauthorized tenant removal.
+  See the official announcement for more information:
+  [mender.io/blog/cve-2026-107905-cve-2026-56133-cve-2026-107906-cve-2026-111863-security-vulnerabilities-in-mender-server](https://mender.io/blog/cve-2026-107905-cve-2026-56133-cve-2026-107906-cve-2026-111863-security-vulnerabilities-in-mender-server)
 
 ### Bug fixes
 
