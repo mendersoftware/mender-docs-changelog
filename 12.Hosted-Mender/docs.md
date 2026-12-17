@@ -7,6 +7,23 @@ shortcode-core:
 github: false
 ---
 
+## 5.0.0-saas.6 - 2026-12-18
+
+
+### Bug fixes
+
+- *(auditlogs)* Include time in the csv output ([ME-782](https://northerntech.atlassian.net/browse/ME-782)) ([f55d6f8](https://github.com/mendersoftware/mender-server-enterprise/commit/f55d6f84e6bf4624d480bfb23c3db94ec7b347b6)) by @merlin-northern
+- *(generate-delta-worker)* Use new context to report job failure ([MEN-10539](https://northerntech.atlassian.net/browse/MEN-10539)) ([0eb2371](https://github.com/mendersoftware/mender-server-enterprise/commit/0eb2371b75829f7afe04cf1699d18d5df51f5e60)) by @frodeha
+- *(deviceauth)* `propagate-inventory` skips invalid device identities ([68b6947](https://github.com/mendersoftware/mender-server-enterprise/commit/68b6947be4b58fdc6f6d091f2445fce9b19831fe)) by @alfrunes
+
+### All tickets resolved in this release
+
+| Ticket |
+|---|
+| [ME-782](https://northerntech.atlassian.net/browse/ME-782) |
+| [MEN-10539](https://northerntech.atlassian.net/browse/MEN-10539) |
+
+
 ## 5.0.0-saas.5 - 2026-12-14
 
 
